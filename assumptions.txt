@@ -1,0 +1,35 @@
+# Task 2 – Assumptions and Decisions
+
+## 1. Data Source
+- Used simulated demand data generated using Python.
+- No real customer or company data was used.
+- The dataset contains 365 daily observations.
+- Date range: 1 January 2025 to 31 December 2025.
+
+## 2. Data Assumptions
+- Demand is recorded once per day.
+- Demand values are non-negative.
+- Dates are unique and arranged chronologically.
+- A weekly demand pattern is assumed.
+
+## 3. Baseline Method
+- Selected the Seasonal Naive forecasting method.
+- Used a 7-day lag.
+- Each prediction uses the demand value from seven days earlier.
+- This method provides a simple baseline for comparison with more advanced forecasting models.
+
+## 4. Validation Decisions
+- Used a chronological 80/20 split.
+- Training observations: 286.
+- Validation observations: 72.
+- Future observations were not used to train the baseline.
+
+## 5. Evaluation Metrics
+- Mean Absolute Error (MAE): 5.569
+- Root Mean Squared Error (RMSE): 6.959
+
+## 6. Limitations
+- The dataset is simulated and may not represent real-world demand.
+- Holidays and unexpected events are not considered.
+- The weekly pattern may change over time.
+- The baseline uses only the demand from seven days earlier.

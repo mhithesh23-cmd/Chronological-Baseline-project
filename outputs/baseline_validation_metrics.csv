@@ -1,0 +1,2 @@
+method,training_observations,validation_observations,MAE,RMSE
+Seasonal Naive - 7 Day Lag,286,72,5.569444444444445,6.959206532037655
